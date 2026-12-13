@@ -1,0 +1,501 @@
+Order ID,Order Date,Region,Sales Rep,Product,Qty,Unit Price,Discount,Customer
+SO-10001,2025-09-01,E.,Casey Patel,27in monitor,1,$285.60,10%,Acme Consulting
+SO-10002,23/10/2025, East,Casey Patel,27in Monitor,2,272.81,15%,Blue Harbor Consulting
+SO-10003,2025/05/12,East,Casey Patel,Wireless Mouse,3,25.08,25%,Brightline Studio
+SO-10004,2025/01/08,EAST,Jordan Kim,Mechanical Keyboard,5,USD 92.26,,Silverline Supplies
+SO-10005,08/08/2025,NORTH,Alex Morgan,  Ergonomic Chair , 1.0 ,USD 343.00,0.10,Blue Harbor Studio
+SO-10006,"Dec 23, 2025",south,Chris Diaz,Standing Desk,2,519.69,0,Silverline Logistics
+SO-10007,05/03/2025, East,Jordan Kim,Mechanical Keyboard,4,92.21,0%,Redwood Media
+SO-10008,24/01/2025, North ,Alex Morgan,34in Ultrawide Monitor,4,USD 540.23,0,Redwood Studio
+SO-10009,2025-12-10,W.,Morgan Shaw,27in Monitor,1,286.32,0.05,
+SO-10010,03/12/2025,north,Jamie Lee,Standing Desk,4,522.85,5%,Orbit Media
+SO-10011,"Dec 25, 2025", East,Casey Patel,27IN MONITOR,3,USD 276.18,10%,Redwood Media
+SO-10012,2025-03-03,E.,Jordan Kim,Wireless Mouse,1,26.00,15%,Silverline Labs
+SO-10013,2025/04/16,West  ,Riley Chen,27in Monitor,1,$283.44,0,Ironbridge Supplies
+SO-10014,2025-11-08, North ,Alex Morgan,standing desk,1,483.21,,Brightline Media
+SO-10015,2025/07/07,WEST,Morgan Shaw,Wireless Mouse,1,23.75,0,Northwind Consulting
+SO-10016,02/03/2025,East,Jordan Kim,Wireless Mouse,3,$23.88,5%,Orbit Consulting
+SO-10017,"Dec 08, 2025",EAST,Jordan Kim,Wireless Mouse,3,USD 24.79,5%,Lakeside Supplies
+SO-10018,2025-06-25,W.,Riley Chen,Wireless Mouse,2,USD 26.24,25%,Brightline Group
+SO-10019,2025-03-27,E.,Casey Patel,34in Ultrawide Monitor,3,575.75,0.10,Blue Harbor Media
+SO-10020,"Oct 05, 2025",N.,Jamie Lee,27in Monitor,3,$270.73,5%,Orbit Media
+SO-10021,2025-01-11,East,Jordan Kim,34in Ultrawide Monitor,1,$545.81,10%,Cedar Group
+SO-10022,"Feb 05, 2025",north,Alex Morgan,Laptop Stand,5,46.33,0.15,Silverline Group
+SO-10023,"Dec 08, 2025",West  ,Riley Chen,USB-C Hub,5,$37.62,10%,Pinecrest Design
+SO-10024,"Nov 15, 2025",South,Taylor Brooks,27in Monitor,1,283.46,0%,Acme Consulting
+SO-10025,"Dec 06, 2025", East,Jordan Kim,34in Ultrawide Monitor,1,USD 554.30,0,Acme Studio
+SO-10026,"Nov 22, 2025",E.,Casey Patel,27in Monitor,2,267.00,10%,Summit Group
+SO-10027,23/05/2025,N.,Jamie Lee,USB-C Hub,1,USD 40.15,0,Orbit Group
+SO-10028,11/09/2025,South,Taylor Brooks,Standing Desk,3,USD 499.56,10%,Lakeside Media
+SO-10029,2025/11/05, North ,Alex Morgan,27in Monitor,20,282.10,10%,Lakeside Consulting
+SO-10030,2025/12/28,East,Jordan Kim,Mechanical Keyboard,4,$86.50,0.15,Lakeside Supplies
+SO-10031,2025/08/11,west,Morgan Shaw,Standing Desk,3,509.94,0.05,Redwood Logistics
+SO-10032,2025-04-15,north,Alex Morgan,  34in Ultrawide Monitor ,1,539.99,20%,Orbit Supplies
+SO-10033,2025-08-14,N.,Jamie Lee,Ergonomic Chair,2,USD 337.88,0.20,Orbit Supplies
+SO-10034,2025/10/26,EAST,Casey Patel,27in Monitor,2,272.66,,Orbit Logistics
+SO-10035,"Sep 03, 2025",east,Casey Patel,USB-C Hub,5,38.24,0,Summit Studio
+SO-10036,2025-07-24,East,Jordan Kim,  Laptop Stand , 1.0 ,$43.06,20%,Pinecrest Design
+SO-10037,2025-08-07,south,Taylor Brooks,34IN ULTRAWIDE MONITOR, 4.0 ,USD 530.76,5%,Orbit Studio
+SO-10038,2025-10-03,E.,Jordan Kim,27in Monitor,1,286.60,15%,Lakeside Logistics
+SO-10039,27/11/2025,South ,Chris Diaz,Ergonomic Chair,10,USD 333.46,15%,Pinecrest Supplies
+SO-10040,19/11/2025, North ,Jamie Lee,27in Monitor,5,USD 267.47,0.20,Brightline Consulting
+SO-10041,09/04/2025,West  ,Morgan Shaw,34in Ultrawide Monitor,2,549.91,0,Pinecrest Labs
+SO-10042,"Feb 08, 2025",South ,Taylor Brooks,27in Monitor,1,USD 281.28,0,Blue Harbor Group
+SO-10043,"May 24, 2025",East,Jordan Kim,USB-C Hub,1,USD 40.44,0,
+SO-10044,2025-01-10,E.,Casey Patel,USB-C Hub,3,$40.50,,Summit Studio
+SO-10045,27/07/2025,N.,Jamie Lee,standing desk,1,505.46,0,Silverline Supplies
+SO-10046,2025/09/25,EAST,Jordan Kim,Standing Desk,5,488.89,5%,Lakeside Studio
+SO-10047,2025/09/06,NORTH,Alex Morgan,  Mechanical Keyboard ,1,88.19,0.10,Blue Harbor Labs
+SO-10048,"Dec 26, 2025",west,Riley Chen,27in monitor,2,280.24,5%,Summit Design
+SO-10049,2025-07-10, East,Casey Patel,34in Ultrawide Monitor, 2.0 ,$548.66,,Lakeside Media
+SO-10050,2025/08/25, East,Jordan Kim,Standing Desk,2,USD 496.12,,Northwind Design
+SO-10051,"Oct 10, 2025",EAST,Casey Patel,ERGONOMIC CHAIR,4,330.65,,Lakeside Design
+SO-10052,2025-07-02,north,Jamie Lee,Laptop Stand,3,N/A,0,Blue Harbor Group
+SO-10053,26/09/2025,North,Jamie Lee,USB-C Hub,1,$37.58,0%,Redwood Labs
+SO-10054,16/06/2025,West,Morgan Shaw,27in Monitor,2,USD 269.09,0%,Acme Studio
+SO-10055,"Apr 19, 2025",E.,Casey Patel,Standing Desk,5,$496.33,0,Silverline Labs
+SO-10056,14/11/2025, North ,Alex Morgan,STANDING DESK,3,USD 514.54,,Pinecrest Studio
+SO-10442,2025/12/20,EAST,Jordan Kim,Wireless Mouse,1,25.00,0%,Northwind Supplies
+SO-10057,"Dec 01, 2025",EAST,Casey Patel,Ergonomic Chair,5,344.46,0,Cedar Studio
+SO-10058,"Dec 16, 2025",west,Riley Chen,Wireless Mouse,3,24.33,10%,Pinecrest Studio
+SO-10059,2025/04/01,N.,Alex Morgan,  Wireless Mouse ,1,24.68,0,Pinecrest Group
+SO-10060,"Feb 15, 2025",E.,Jordan Kim,standing desk,1,474.52,0.15,Lakeside Labs
+SO-10061,2025/10/15,W.,Morgan Shaw,27in Monitor,,USD 288.86,0,Summit Consulting
+SO-10062,"Nov 25, 2025",east,Casey Patel,  Wireless Mouse ,10,USD 25.60,15%,Lakeside Design
+SO-10063,04/02/2025,West,Morgan Shaw,Wireless Mouse,1,$24.84,5%,Cedar Media
+SO-10064,2025-12-27, North ,Alex Morgan,STANDING DESK,10,488.78,15%,Lakeside Media
+SO-10065,2025/12/26,EAST,Casey Patel,Mechanical Keyboard,4,84.67,5%,Lakeside Media
+SO-10066,"Jan 18, 2025",South ,Chris Diaz,27IN MONITOR,3,USD 282.78,0,Blue Harbor Media
+SO-10067,2025/12/05,S.,Chris Diaz,Laptop Stand,3,46.09,20%,Orbit Design
+SO-10068,"Apr 23, 2025",S.,Taylor Brooks,standing desk,2,485.83,0,Blue Harbor Consulting
+SO-10069,20/09/2025,West,Riley Chen,Wireless Mouse,,$24.35,0,Silverline Design
+SO-10070,05/11/2025,West,Morgan Shaw,34in Ultrawide Monitor,4,USD 527.58,15%,
+SO-10071,2025-10-17, North ,Alex Morgan,Mechanical Keyboard, 2.0 ,91.47,5%,Redwood Logistics
+SO-10072,2025/09/01,North,Alex Morgan,Standing Desk,5,$495.32,0%,Orbit Studio
+SO-10073,15/08/2025, East,Casey Patel,Ergonomic Chair,1,335.64,0.15,Orbit Supplies
+SO-10074,2025-05-11,East,Jordan Kim,Laptop Stand,10,45.84,0,
+SO-10075,2025/12/18,South,Taylor Brooks,Mechanical Keyboard,2,92.33,20%,Northwind Consulting
+SO-10076,2025/03/04,S.,Chris Diaz,Laptop Stand,1,44.00,,Northwind Group
+SO-10077,11/11/2025,South,Chris Diaz,USB-C Hub,5,39.76,0%,Northwind Design
+SO-10078,2025-10-25,West,Morgan Shaw,Mechanical Keyboard,5,85.93,0.10,Summit Logistics
+SO-10079,"Jul 12, 2025",South,Chris Diaz,34in Ultrawide Monitor,3,$554.11,0.05,Brightline Consulting
+SO-10080,10/11/2025,S.,Taylor Brooks,wireless mouse,2,$24.82,,Pinecrest Logistics
+SO-10081,2025-11-19,SOUTH,Chris Diaz,Ergonomic Chair,3,326.29,0%,Blue Harbor Consulting
+SO-10082,"Feb 14, 2025",east,Jordan Kim,Mechanical Keyboard,2,87.31,0%,Cedar Design
+SO-10083,2025-11-27,north,Jamie Lee,Mechanical Keyboard,1,86.31,5%,Silverline Studio
+SO-10084,"Dec 11, 2025",WEST,Riley Chen,Laptop Stand,1,43.06,,Acme Group
+SO-10085,2025-04-21,West  ,Riley Chen,Mechanical Keyboard,3,$89.06,,Pinecrest Labs
+SO-10086,2025/12/11,West  ,Riley Chen,Mechanical Keyboard,2,86.09,0%,Lakeside Media
+SO-10278,"Jun 04, 2025",E.,Casey Patel,34in Ultrawide Monitor,1,527.97,5%,Cedar Consulting
+SO-10087,21/11/2025,SOUTH,Chris Diaz,Laptop Stand,1,USD 45.80,0,Northwind Studio
+SO-10088,2025-12-10, East,Casey Patel,laptop stand,4,45.77,0.15,Pinecrest Media
+SO-10089,2025-12-05,NORTH,Alex Morgan,Mechanical Keyboard,2,$89.35,10%,Silverline Group
+SO-10090,"Mar 15, 2025", North ,Alex Morgan,Laptop Stand,3,43.82,0,Brightline Studio
+SO-10091,15/12/2025,south,Chris Diaz,34in Ultrawide Monitor,4,549.16,0%,Redwood Media
+SO-10092,17/10/2025,West  ,Riley Chen,34in Ultrawide Monitor,1,530.35,0%,Acme Consulting
+SO-10093,"Jun 12, 2025",north,Alex Morgan,mechanical keyboard,2,84.80,20%,Ironbridge Logistics
+SO-10094,2025/09/03,North,Jamie Lee,  27in Monitor ,5,$280.36,10%,Silverline Group
+SO-10095,"Feb 16, 2025", East,Jordan Kim,Wireless Mouse,3,25.18,10%,Lakeside Supplies
+SO-10096,"Dec 03, 2025",WEST,Riley Chen,Wireless Mouse,2,$24.92,5%,Lakeside Studio
+SO-10097,2025/08/25,South ,Chris Diaz,Wireless Mouse,2,24.59,0.05,Acme Design
+SO-10331,2025-12-15,North,Alex Morgan,Laptop Stand,3,$46.83,10%,Orbit Labs
+SO-10098,2025/01/07,WEST,Riley Chen,Laptop Stand,10,45.07,25%,Lakeside Consulting
+SO-10099,12/02/2025,South ,Taylor Brooks,Ergonomic Chair,3,USD 341.98,,Ironbridge Supplies
+SO-10100,"Jun 27, 2025", North ,Jamie Lee,  34in Ultrawide Monitor ,1,525.95,10%,Cedar Supplies
+SO-10419,04/12/2025,S.,Taylor Brooks,Laptop Stand,5,44.74,0%,Ironbridge Consulting
+SO-10101,21/06/2025,West,Riley Chen,Wireless Mouse,1,25.33,0,Blue Harbor Studio
+SO-10102,"Sep 12, 2025",South ,Chris Diaz,Wireless Mouse,3,25.44,20%,Summit Consulting
+SO-10103,2025/02/24,north,Jamie Lee,Ergonomic Chair,10,$316.42,10%,Blue Harbor Labs
+SO-10104,"Dec 15, 2025",WEST,Riley Chen,Laptop Stand,3,45.94,0.05,Redwood Labs
+SO-10105,26/12/2025,N.,Alex Morgan,standing desk,1,501.70,0,Redwood Consulting
+SO-10106,"Jun 19, 2025",north,Alex Morgan,Laptop Stand,3,44.77,10%,Blue Harbor Group
+SO-10107,2025-04-06,SOUTH,Chris Diaz,27in Monitor,1,$291.30,0.20,Silverline Media
+SO-10004,2025/01/08,EAST,Jordan Kim,Mechanical Keyboard,5,USD 92.26,,Silverline Supplies
+SO-10108,"Jul 06, 2025",E.,Jordan Kim,USB-C Hub, 1.0 ,$39.99,20%,Silverline Labs
+SO-10109,"Mar 19, 2025",South ,Chris Diaz,Wireless Mouse,2,USD 25.31,,
+SO-10110,"Jun 16, 2025",South ,Chris Diaz,Laptop Stand,3,$44.16,10%,Pinecrest Consulting
+SO-10111,05/06/2025,NORTH,Jamie Lee,  34in Ultrawide Monitor ,10,568.99,0,Pinecrest Group
+SO-10112,2025-07-03,WEST,Morgan Shaw,Standing Desk,,484.79,0%,Redwood Design
+SO-10113,05/02/2025,WEST,Morgan Shaw,laptop stand,4,44.40,0%,Silverline Group
+SO-10114,2025/02/04,S.,Chris Diaz,laptop stand,2,USD 44.40,0,Redwood Logistics
+SO-10115,"Sep 17, 2025",N.,Jamie Lee,Laptop Stand,1,47.21,10%,Summit Media
+SO-10116,2025-01-11,E.,Casey Patel,Ergonomic Chair,2,338.76,10%,Silverline Labs
+SO-10117,2025-01-16,north,Alex Morgan,Ergonomic Chair,1,334.95,0,Orbit Design
+SO-10118,2025/09/16,W.,Morgan Shaw,Wireless Mouse,3,25.04,0.05,Redwood Supplies
+SO-10119,"Nov 24, 2025",east,Casey Patel,34in Ultrawide Monitor,3,532.11,0,Cedar Studio
+SO-10120,2025/08/26,EAST,Jordan Kim,34in Ultrawide Monitor,1,558.70,0%,Pinecrest Studio
+SO-10121,07/10/2025,north,Alex Morgan,34in Ultrawide Monitor,10,559.77,,Blue Harbor Design
+SO-10122,2025/10/04, East,Casey Patel,USB-C Hub,1,USD 39.70,0.20,
+SO-10123,21/11/2025,East,Casey Patel,Wireless Mouse,,24.18,0.20,Acme Design
+SO-10124,2025/08/04,west,Morgan Shaw,Laptop Stand,1,USD 47.20,5%,Pinecrest Logistics
+SO-10125,2025/10/01, East,Casey Patel,34in ultrawide monitor,2,$563.12,0,Pinecrest Supplies
+SO-10126,2025-04-09,SOUTH,Taylor Brooks,Standing Desk,4,$521.66,0%,Northwind Design
+SO-10127,23/07/2025,east,Jordan Kim,Mechanical Keyboard,3,92.92,0%,Orbit Supplies
+SO-10128,2025-12-25,E.,Casey Patel,27in Monitor,4,284.03,5%,Acme Group
+SO-10129,07/12/2025,E.,Casey Patel,usb-c hub,1,40.90,0,Northwind Studio
+SO-10130,02/06/2025,E.,Jordan Kim,34in ultrawide monitor,3,$543.29,15%,Blue Harbor Studio
+SO-10131,2025/07/10,SOUTH,Taylor Brooks,USB-C Hub,4,41.39,5%,Lakeside Group
+SO-10132,05/12/2025,east,Jordan Kim,Laptop Stand,1,47.22,0,Redwood Design
+SO-10133,2025-03-15,South ,Chris Diaz,34in Ultrawide Monitor,1,569.60,0.10,Silverline Design
+SO-10134,2025-12-08,east,Casey Patel,  Ergonomic Chair ,2,330.31,10%,Silverline Design
+SO-10135,"Nov 08, 2025",South,Chris Diaz,USB-C Hub,20,39.58,0%,Lakeside Logistics
+SO-10136,2025/11/11,east,Jordan Kim,Ergonomic Chair,1,324.94,10%,Redwood Group
+SO-10137,2025/06/17,NORTH,Alex Morgan,27in Monitor,1,$274.26,0,Lakeside Media
+SO-10138,2025-01-03,north,Alex Morgan,27in Monitor,2,289.31,0,Brightline Group
+SO-10139,"Oct 13, 2025",WEST,Morgan Shaw,Laptop Stand,4,44.46,5%,Pinecrest Design
+SO-10289,"Apr 09, 2025",E.,Casey Patel,Ergonomic Chair,1,$327.19,15%,Brightline Media
+SO-10140,2025-05-07,SOUTH,Taylor Brooks,Ergonomic Chair,1,$340.98,10%,Brightline Group
+SO-10141,22/09/2025,SOUTH,Chris Diaz,STANDING DESK,10,N/A,,Redwood Consulting
+SO-10142,27/11/2025,East,Jordan Kim,Wireless Mouse,2,25.85,0,Lakeside Design
+SO-10143,2025-01-18,S.,Taylor Brooks,Wireless Mouse,2,$24.43,25%,Redwood Consulting
+SO-10144,2025/03/17, North ,Alex Morgan,Laptop Stand,1,44.54,,Lakeside Consulting
+SO-10145,02/09/2025,North,Jamie Lee,Ergonomic Chair,2,USD 328.21,5%,Redwood Consulting
+SO-10146,"Mar 28, 2025",E.,Jordan Kim,  Standing Desk ,1,$520.17,10%,Silverline Consulting
+SO-10147,2025/11/27,S.,Taylor Brooks,Mechanical Keyboard,1,89.57,5%,Ironbridge Design
+SO-10148,2025/10/12,NORTH,Alex Morgan,Ergonomic Chair,1,315.05,5%,Cedar Supplies
+SO-10149,2025-05-06,East,Casey Patel,ERGONOMIC CHAIR,1,332.90,10%,Orbit Labs
+SO-10150,01/02/2025,West  ,Morgan Shaw,Standing Desk,2,$487.51,,Cedar Supplies
+SO-10151,26/09/2025,S.,Chris Diaz,Ergonomic Chair,1,USD 326.16,0.10,Pinecrest Group
+SO-10152,2025/03/09,S.,Chris Diaz,Standing Desk,4,$492.07,0.20,Cedar Logistics
+SO-10153,28/05/2025,SOUTH,Taylor Brooks,Laptop Stand,2,46.46,10%,Orbit Logistics
+SO-10154,"Apr 23, 2025",East,Jordan Kim,27in Monitor,1,272.87,10%,Acme Consulting
+SO-10155,2025/07/23, North ,Alex Morgan,34in Ultrawide Monitor,5,525.35,15%,Orbit Media
+SO-10156,2025/01/20,S.,Chris Diaz,Ergonomic Chair,2,342.93,15%,Silverline Design
+SO-10157,2025/02/25,NORTH,Jamie Lee,LAPTOP STAND,1,$45.51,5%,Redwood Logistics
+SO-10158,08/10/2025,SOUTH,Chris Diaz,Ergonomic Chair,2,334.91,10%,Blue Harbor Media
+SO-10159,2025-10-12,South ,Taylor Brooks,Standing Desk,4,500.05,,Acme Logistics
+SO-10160,2025/09/22,West  ,Riley Chen,27in Monitor,2,N/A,0,Orbit Logistics
+SO-10161,2025-09-07,S.,Chris Diaz,Ergonomic Chair,2,335.74,0,Pinecrest Logistics
+SO-10162,"Oct 16, 2025",EAST,Casey Patel,Laptop Stand,2,45.50,0.05,Silverline Media
+SO-10163,2025/10/11, North ,Alex Morgan,34in Ultrawide Monitor,1,542.04,0,Redwood Group
+SO-10164,2025/04/06,south,Chris Diaz,Standing Desk,3,517.24,0.20,Orbit Design
+SO-10165,"Jun 27, 2025",South,Taylor Brooks,  USB-C Hub ,1,37.65,10%,Ironbridge Group
+SO-10166,2025-07-17, North ,Alex Morgan,Mechanical Keyboard,1,89.38,25%,Summit Media
+SO-10167,09/01/2025,south,Taylor Brooks,Mechanical Keyboard,2,93.40,10%,Northwind Labs
+SO-10168,"Nov 26, 2025",NORTH,Jamie Lee,Laptop Stand,2,45.44,,Northwind Labs
+SO-10169,"Nov 02, 2025",west,Morgan Shaw,USB-C Hub,3,USD 38.05,0,Orbit Studio
+SO-10170,2025/09/25,NORTH,Alex Morgan,34in Ultrawide Monitor,3,$569.71,0,Lakeside Labs
+SO-10171,"May 03, 2025",WEST,Morgan Shaw,Ergonomic Chair,1,326.69,0,Cedar Consulting
+SO-10172,2025/11/02,North,Jamie Lee,  Standing Desk ,1,$520.43,0%,Northwind Design
+SO-10173,2025-12-03, East,Casey Patel,34in Ultrawide Monitor,1,558.03,5%,Ironbridge Logistics
+SO-10174,"Mar 03, 2025",North,Jamie Lee,27in Monitor,2,$277.47,,Ironbridge Supplies
+SO-10175,12/02/2025,West,Riley Chen,USB-C Hub,2,40.74,15%,Lakeside Studio
+SO-10176,2025/12/20,EAST,Casey Patel,27in Monitor,1,USD 267.85,10%,Brightline Group
+SO-10177,20/09/2025, North ,Jamie Lee,Wireless Mouse,5,25.39,0,Pinecrest Group
+SO-10178,2025/04/21,EAST,Jordan Kim,Wireless Mouse,-20,26.07,,Silverline Consulting
+SO-10179,2025/04/02,West  ,Morgan Shaw,ergonomic chair,2,333.23,0.05,Blue Harbor Logistics
+SO-10180,2025-07-07,WEST,Morgan Shaw,USB-C Hub,2,$39.07,5%,Orbit Group
+SO-10181,02/09/2025,South ,Taylor Brooks,USB-C Hub,1,40.32,10%,Cedar Group
+SO-10182,"Nov 09, 2025",E.,Jordan Kim,Mechanical Keyboard,4,84.81,0.15,Pinecrest Logistics
+SO-10183,2025-01-28,east,Jordan Kim,laptop stand,1,$46.23,0.20,Cedar Media
+SO-10184,"Mar 28, 2025",NORTH,Alex Morgan,Ergonomic Chair,1,320.72,20%,Northwind Media
+SO-10185,"Jul 02, 2025",WEST,Riley Chen,Mechanical Keyboard, 5.0 ,$92.26,10%,Summit Media
+SO-10186,12/04/2025,east,Jordan Kim,Standing Desk, 20.0 ,512.77,10%,Ironbridge Studio
+SO-10187,, East,Casey Patel,Ergonomic Chair,5,$336.48,0%,Blue Harbor Consulting
+SO-10188,28/04/2025, East,Jordan Kim,Laptop Stand,2,46.12,5%,Brightline Media
+SO-10189,26/11/2025,south,Chris Diaz,LAPTOP STAND,1,43.97,0,Blue Harbor Group
+SO-10190,"Dec 07, 2025",S.,Chris Diaz,  Standing Desk ,1,$480.03,0,Cedar Supplies
+SO-10191,10/01/2025,North,Jamie Lee,USB-C HUB,1,$39.12,,Brightline Design
+SO-10192,,East,Jordan Kim,Mechanical Keyboard,2,$86.85,0.15,Blue Harbor Group
+SO-10193,2025/07/06,west,Morgan Shaw,  Ergonomic Chair ,4,USD 325.55,0,Acme Design
+SO-10194,2025/09/21,north,Jamie Lee,  Ergonomic Chair ,5,328.31,,Orbit Studio
+SO-10195,18/05/2025,West,Morgan Shaw,Laptop Stand, 10.0 ,45.01,0%,Acme Group
+SO-10196,"Jul 12, 2025",E.,Jordan Kim,27in Monitor,20,267.84,0.10,Cedar Supplies
+SO-10197,2025-12-06,NORTH,Alex Morgan,Laptop Stand,4,45.89,0.20,Redwood Supplies
+SO-10198,03/07/2025,north,Jamie Lee,27in Monitor,1,N/A,0%,Acme Group
+SO-10199,2025/08/05,E.,Jordan Kim,Laptop Stand,10,44.43,20%,Orbit Group
+SO-10200,"Dec 21, 2025",SOUTH,Chris Diaz,  Laptop Stand , 1.0 ,N/A,0,Silverline Studio
+SO-10201,"Sep 26, 2025",West,Riley Chen,27in Monitor,3,267.95,,Ironbridge Logistics
+SO-10202,2025-10-11,South,Chris Diaz,34in Ultrawide Monitor,1,559.61,0,Pinecrest Group
+SO-10203,13/05/2025,north,Jamie Lee,standing desk,4,USD 502.89,0.10,Summit Labs
+SO-10204,2025-01-06,WEST,Morgan Shaw,USB-C Hub,3,39.69,20%,Orbit Group
+SO-10205,"Feb 07, 2025",WEST,Morgan Shaw,  Ergonomic Chair , 3.0 ,336.31,0.10,
+SO-10206,"Jan 03, 2025",North,Jamie Lee,Standing Desk,1,475.33,0,Lakeside Design
+SO-10207,2025/09/13,NORTH,Alex Morgan,Ergonomic Chair,2,$327.22,,Blue Harbor Logistics
+SO-10208,2025/11/14,W.,Morgan Shaw,27in Monitor,2,N/A,0.15,Ironbridge Consulting
+SO-10209,17/08/2025,west,Riley Chen,USB-C HUB,1,40.52,0,Brightline Labs
+SO-10210,2025/09/27,E.,Casey Patel,Laptop Stand,10,46.86,,Ironbridge Labs
+SO-10211,2025-08-14,North,Alex Morgan,USB-C Hub,1,39.85,0.10,Summit Labs
+SO-10212,2025/07/20,South,Taylor Brooks,USB-C Hub,1,$38.09,5%,Pinecrest Design
+SO-10213,2025-12-01,south,Chris Diaz,34in Ultrawide Monitor,1,567.82,0.15,Summit Logistics
+SO-10214,"Sep 03, 2025",North,Alex Morgan,27in monitor,10,276.41,,Northwind Media
+SO-10215,"Nov 27, 2025",NORTH,Jamie Lee,Wireless Mouse,2,$26.03,10%,Brightline Media
+SO-10216,"Sep 06, 2025",West,Morgan Shaw,standing desk, 2.0 ,491.50,0,Brightline Design
+SO-10217,2025/10/09,east,Jordan Kim,Wireless Mouse, 5.0 ,USD 26.16,0.10,Ironbridge Consulting
+SO-10218,2025/09/14,W.,Riley Chen,laptop stand,2,43.73,0%,Redwood Group
+SO-10219,"Sep 10, 2025",EAST,Casey Patel,  Standing Desk ,1,$523.37,5%,Silverline Design
+SO-10220,2025/05/05,East,Jordan Kim,Standing Desk,20,487.00,0,Lakeside Supplies
+SO-10221,06/04/2025,WEST,Riley Chen,  USB-C Hub ,1,39.38,0.10,Cedar Logistics
+SO-10222,2025-08-15,West  ,Riley Chen,Standing Desk,1,505.71,0.05,
+SO-10223,2025/11/05,west,Morgan Shaw,Laptop Stand,2,$45.31,0.20,Lakeside Studio
+SO-10224,02/05/2025, North ,Alex Morgan,34IN ULTRAWIDE MONITOR,1,564.02,0.05,Pinecrest Supplies
+SO-10225,2025-01-07,East,Jordan Kim,  Wireless Mouse ,5,USD 25.63,5%,Orbit Labs
+SO-10226,"Apr 03, 2025",West  ,Riley Chen,34in Ultrawide Monitor,10,546.58,5%,Northwind Supplies
+SO-10227,13/12/2025,North,Jamie Lee,27in Monitor,3,268.71,10%,Summit Studio
+SO-10228,2025/09/20,West  ,Morgan Shaw,MECHANICAL KEYBOARD,3,84.73,10%,Ironbridge Studio
+SO-10229,2025-01-14,E.,Jordan Kim,34in Ultrawide Monitor,3,560.02,0,Summit Labs
+SO-10230,2025/12/12,EAST,Jordan Kim,34in ultrawide monitor,1,551.64,20%,Lakeside Supplies
+SO-10231,"Dec 25, 2025",EAST,Casey Patel,mechanical keyboard,5,90.28,0%,Cedar Media
+SO-10232,"May 24, 2025",NORTH,Jamie Lee,Wireless Mouse,1,24.09,0.05,Cedar Consulting
+SO-10233,15/06/2025,North,Alex Morgan,Ergonomic Chair,3,328.28,0,Blue Harbor Supplies
+SO-10234,2025-09-26,east,Casey Patel,Standing Desk,1,493.00,,Blue Harbor Studio
+SO-10235,2025-05-23,West  ,Riley Chen,27in Monitor,20,283.74,0,Redwood Group
+SO-10236,01/09/2025,East,Casey Patel,USB-C Hub,2,USD 39.38,0,Redwood Media
+SO-10237,,NORTH,Alex Morgan,Standing Desk,4,$496.41,0.15,Orbit Design
+SO-10238,2025/08/27,NORTH,Jamie Lee,34in Ultrawide Monitor,5,552.42,0.10,Redwood Group
+SO-10239,"Sep 23, 2025",EAST,Casey Patel,Standing Desk,1,$511.94,0,Pinecrest Group
+SO-10240,2025/10/24,south,Taylor Brooks,34in Ultrawide Monitor,3,USD 531.85,0.20,Acme Supplies
+SO-10241,2025/11/19,North,Alex Morgan,Standing Desk,2,503.46,5%,Northwind Media
+SO-10242,2025/03/27, North ,Alex Morgan,Ergonomic Chair,3,332.49,0,Northwind Labs
+SO-10243,24/09/2025,east,Casey Patel,Laptop Stand,3,$46.96,5%,Lakeside Consulting
+SO-10244,2025/03/18,E.,Casey Patel,Laptop Stand,3,$46.17,5%,Acme Consulting
+SO-10245,2025-01-02,NORTH,Alex Morgan,USB-C Hub, 20.0 ,40.22,,Silverline Media
+SO-10246,"Oct 28, 2025",North,Jamie Lee,Ergonomic Chair,1,338.35,0.10,
+SO-10247,"Oct 07, 2025",E.,Jordan Kim,Standing Desk,4,USD 519.53,10%,Lakeside Group
+SO-10248,24/12/2025,E.,Casey Patel,ergonomic chair,1,321.73,,Northwind Consulting
+SO-10249,"Sep 25, 2025",W.,Riley Chen,34in Ultrawide Monitor,2,552.99,0,Orbit Supplies
+SO-10250,2025/06/12,N.,Alex Morgan,27IN MONITOR,3,$274.29,0,Acme Supplies
+SO-10251,"May 26, 2025",W.,Morgan Shaw,Ergonomic Chair,1,336.37,0%,Redwood Labs
+SO-10252,25/02/2025, East,Jordan Kim,  Wireless Mouse ,3,24.27,5%,Orbit Group
+SO-10249,"Sep 25, 2025",W.,Riley Chen,34in Ultrawide Monitor,2,552.99,0,Orbit Supplies
+SO-10253,2025-12-24,east,Casey Patel,Wireless Mouse,2,$24.57,0%,Orbit Design
+SO-10254,2025-09-14,S.,Chris Diaz,Ergonomic Chair,3,330.15,5%,Summit Supplies
+SO-10255,03/04/2025,N.,Alex Morgan,STANDING DESK,2,515.07,0%,Lakeside Labs
+SO-10256,26/10/2025,West,Riley Chen,laptop stand,10,42.80,15%,Summit Group
+SO-10257,24/10/2025,south,Taylor Brooks,  Ergonomic Chair ,5,340.56,,Redwood Media
+SO-10258,"Aug 10, 2025",EAST,Jordan Kim,34in Ultrawide Monitor,1,USD 561.38,,Brightline Studio
+SO-10259,2025/06/20,east,Jordan Kim,USB-C Hub,2,38.96,0,Summit Consulting
+SO-10260,2025-02-24,south,Chris Diaz,Standing Desk,2,$491.95,0,Summit Labs
+SO-10261,2025/09/24,N.,Alex Morgan,Wireless Mouse,5,25.32,15%,Pinecrest Design
+SO-10262,"Feb 13, 2025",N.,Alex Morgan,34in Ultrawide Monitor,1,549.06,0,Redwood Labs
+SO-10263,19/03/2025,West  ,Riley Chen,usb-c hub,3,$39.43,0,Redwood Logistics
+SO-10264,"May 16, 2025",WEST,Riley Chen,Wireless Mouse,1,25.36,,Redwood Logistics
+SO-10265,2025-12-08,E.,Jordan Kim,Laptop Stand,4,44.30,0.10,Brightline Consulting
+SO-10266,2025-03-20, East,Casey Patel,Mechanical Keyboard,3,88.24,0,Acme Logistics
+SO-10267,19/02/2025,N.,Jamie Lee,Wireless Mouse,5,$24.11,0%,Blue Harbor Logistics
+SO-10268,16/09/2025,W.,Morgan Shaw,  USB-C Hub ,1,39.15,,Brightline Supplies
+SO-10269,2025-02-01,N.,Alex Morgan,ergonomic chair,4,332.47,,Lakeside Media
+SO-10270,2025/08/12,WEST,Riley Chen,Ergonomic Chair,1,338.95,10%,Summit Design
+SO-10271,09/08/2025,NORTH,Jamie Lee,Wireless Mouse,2,24.03,0%,Summit Labs
+SO-10272,2025/06/12,east,Casey Patel,Ergonomic Chair,4,326.15,10%,Cedar Design
+SO-10273,05/06/2025,West,Riley Chen,Mechanical Keyboard,3,88.52,10%,Ironbridge Labs
+SO-10274,2025/01/13,West,Riley Chen,Wireless Mouse,4,25.80,0,Orbit Consulting
+SO-10275,2025/08/23,West,Riley Chen,Wireless Mouse,10,25.79,5%,Acme Design
+SO-10276,23/07/2025,North,Jamie Lee,USB-C Hub,3,38.95,10%,Brightline Labs
+SO-10277,"Oct 03, 2025",WEST,Riley Chen,34in Ultrawide Monitor,3,552.25,5%,Acme Studio
+SO-10278,"Jun 04, 2025",E.,Casey Patel,34in Ultrawide Monitor,1,527.97,5%,Cedar Consulting
+SO-10279,15/06/2025,west,Morgan Shaw,Wireless Mouse,2,24.38,0%,Brightline Group
+SO-10280,24/06/2025,W.,Morgan Shaw,  Mechanical Keyboard ,2,86.14,0,Pinecrest Group
+SO-10281,"Apr 08, 2025",west,Riley Chen,27IN MONITOR,,288.34,0.15,Silverline Media
+SO-10282,"Nov 02, 2025",West  ,Riley Chen,Laptop Stand,3,USD 44.97,25%,Silverline Labs
+SO-10283,14/08/2025,South ,Chris Diaz,Wireless Mouse,2,24.72,10%,Lakeside Media
+SO-10284,"Aug 11, 2025",SOUTH,Chris Diaz,34in Ultrawide Monitor,1,535.98,0%,Cedar Media
+SO-10285,2025/04/06, East,Jordan Kim,27IN MONITOR,4,$285.16,15%,Northwind Media
+SO-10286,2025-02-28, East,Jordan Kim,Laptop Stand,4,44.10,0.05,Lakeside Studio
+SO-10287,09/10/2025,S.,Chris Diaz,34in Ultrawide Monitor,1,USD 544.16,0,Ironbridge Media
+SO-10288,2025/01/20,N.,Jamie Lee,USB-C Hub,5,$40.06,20%,Cedar Studio
+SO-10289,"Apr 09, 2025",E.,Casey Patel,Ergonomic Chair,1,$327.19,15%,Brightline Media
+SO-10290,2025/12/23,E.,Jordan Kim,27in monitor,1,267.92,,Blue Harbor Supplies
+SO-10291,21/03/2025,west,Riley Chen,ergonomic chair,1,320.69,0%,Pinecrest Design
+SO-10292,2025/12/09,E.,Casey Patel,USB-C Hub,10,USD 40.28,0%,Pinecrest Supplies
+SO-10293,15/11/2025,SOUTH,Taylor Brooks,Ergonomic Chair,,322.54,0,Summit Media
+SO-10294,2025/06/10, East,Jordan Kim,  Wireless Mouse ,2,24.21,0.20,Brightline Design
+SO-10295,2025/06/08,east,Jordan Kim,  34in Ultrawide Monitor ,1,562.34,15%,Pinecrest Labs
+SO-10296,2025-09-07,SOUTH,Taylor Brooks,USB-C HUB,,$39.64,,Northwind Consulting
+SO-10297,"Mar 14, 2025",South,Chris Diaz,standing desk,20,$497.19,0.10,Northwind Group
+SO-10298,2025/11/27,south,Chris Diaz,  Wireless Mouse ,1,$25.66,0,Pinecrest Design
+SO-10299,2025/12/11,NORTH,Alex Morgan,Wireless Mouse,3,25.11,,Brightline Media
+SO-10300,2025/05/06,W.,Riley Chen,Mechanical Keyboard,2,$86.71,25%,Lakeside Group
+SO-10301,2025-12-25,east,Casey Patel,  Wireless Mouse ,2,24.13,0.05,Pinecrest Studio
+SO-10302,"Jan 13, 2025",S.,Taylor Brooks,  USB-C Hub ,1,USD 37.68,10%,Pinecrest Consulting
+SO-10303,"Nov 28, 2025", East,Jordan Kim,Mechanical Keyboard,2,88.55,15%,Silverline Group
+SO-10304,2025/11/08,S.,Chris Diaz,Mechanical Keyboard,3,89.35,,Blue Harbor Design
+SO-10305,2025-01-27,West,Morgan Shaw,USB-C Hub,5,38.32,0%,Acme Media
+SO-10306,2025/09/03,North,Jamie Lee,27in Monitor,3,290.95,0.15,
+SO-10307,2025-09-17,North,Alex Morgan,Mechanical Keyboard,5,85.24,0,Silverline Studio
+SO-10308,2025/03/24,East,Jordan Kim,Mechanical Keyboard,4,89.68,10%,Northwind Design
+SO-10309,"Sep 12, 2025",W.,Riley Chen,Laptop Stand,5,44.61,5%,Summit Studio
+SO-10310,"Jun 13, 2025",North,Jamie Lee,Wireless Mouse,20,USD 25.23,5%,Summit Consulting
+SO-10311,"Jul 19, 2025",WEST,Riley Chen,  USB-C Hub ,1,$39.34,0,Silverline Studio
+SO-10312,2025-10-24,S.,Taylor Brooks,standing desk,1,515.25,10%,Cedar Logistics
+SO-10313,2025-11-14,West  ,Riley Chen,Mechanical Keyboard, 5.0 ,86.57,10%,Cedar Labs
+SO-10314,2025-03-02,east,Casey Patel,Ergonomic Chair,20,$337.32,5%,Pinecrest Design
+SO-10315,13/01/2025, North ,Alex Morgan,Ergonomic Chair,2,$338.01,0,Brightline Group
+SO-10316,11/11/2025,EAST,Casey Patel,Mechanical Keyboard, 1.0 ,USD 88.23,0%,Silverline Media
+SO-10317,20/11/2025,North,Alex Morgan,Wireless Mouse,,24.32,10%,Summit Design
+SO-10318,04/10/2025,S.,Taylor Brooks,Standing Desk,1,484.48,5%,Ironbridge Labs
+SO-10319,"May 22, 2025",East,Casey Patel,34in Ultrawide Monitor, 1.0 ,537.14,0.10,Lakeside Design
+SO-10320,2025/09/28,N.,Alex Morgan,34in Ultrawide Monitor,5,557.20,,Northwind Group
+SO-10321,2025/12/18,West  ,Riley Chen,wireless mouse,1,26.05,0%,Brightline Media
+SO-10322,2025-12-09,W.,Morgan Shaw,  34in Ultrawide Monitor ,5,570.43,15%,Blue Harbor Consulting
+SO-10323,"Aug 22, 2025",E.,Casey Patel,27in Monitor,2,281.03,0,Northwind Labs
+SO-10324,17/10/2025,WEST,Riley Chen,Ergonomic Chair,20,$344.65,0%,Northwind Logistics
+SO-10201,"Sep 26, 2025",West,Riley Chen,27in Monitor,3,267.95,,Ironbridge Logistics
+SO-10325,"Nov 14, 2025",west,Riley Chen,34IN ULTRAWIDE MONITOR,2,572.81,20%,Silverline Media
+SO-10326,2025/08/08,east,Casey Patel,27in Monitor,3,275.07,0.10,Pinecrest Design
+SO-10327,02/03/2025,south,Chris Diaz,  Wireless Mouse ,10,26.12,0,Ironbridge Studio
+SO-10328,2025/06/08,S.,Chris Diaz,Wireless Mouse,3,25.80,10%,Brightline Group
+SO-10329,"Jun 24, 2025", North ,Jamie Lee,Ergonomic Chair,2,USD 333.30,0,Orbit Media
+SO-10330,2025-12-23,east,Jordan Kim,USB-C Hub,2,$40.08,0,Silverline Consulting
+SO-10331,2025-12-15,North,Alex Morgan,Laptop Stand,3,$46.83,10%,Orbit Labs
+SO-10332,"Dec 20, 2025",W.,Riley Chen,  Ergonomic Chair ,2,313.99,,Orbit Supplies
+SO-10333,"Oct 15, 2025",North,Jamie Lee,USB-C Hub,1,38.04,0,Brightline Media
+SO-10334,"Sep 15, 2025",S.,Chris Diaz,mechanical keyboard,3,84.61,20%,Northwind Logistics
+SO-10335,27/09/2025,east,Casey Patel,Laptop Stand,10,42.97,0,Pinecrest Logistics
+SO-10336,2025/05/02,N.,Alex Morgan,34in Ultrawide Monitor,1,570.82,0.15,Cedar Logistics
+SO-10342,"May 13, 2025",EAST,Jordan Kim,USB-C Hub,2,39.06,0.05,Pinecrest Labs
+SO-10337,2025-08-23, North ,Jamie Lee,Wireless Mouse,1,USD 25.56,5%,Silverline Group
+SO-10338,"Feb 19, 2025",south,Chris Diaz,STANDING DESK,2,483.03,5%,Brightline Logistics
+SO-10339,14/12/2025,NORTH,Jamie Lee,Laptop Stand,2,45.62,0%,Acme Studio
+SO-10340,2025/05/13, East,Jordan Kim,Wireless Mouse,5,24.23,15%,Cedar Logistics
+SO-10341,2025-11-24,north,Jamie Lee,34in Ultrawide Monitor,2,558.78,5%,Summit Consulting
+SO-10342,"May 13, 2025",EAST,Jordan Kim,USB-C Hub,2,39.06,0.05,Pinecrest Labs
+SO-10343,2025-04-17,South ,Chris Diaz,Mechanical Keyboard,2,$84.88,0%,Pinecrest Supplies
+SO-10344,25/08/2025,south,Chris Diaz,Mechanical Keyboard,4,92.90,10%,Summit Group
+SO-10345,"Oct 20, 2025",West,Morgan Shaw,Laptop Stand,2,$42.96,0.05,Summit Consulting
+SO-10346,2025-11-22,north,Jamie Lee,USB-C Hub,1,37.98,0.20,Silverline Labs
+SO-10347,2025-01-20,West,Morgan Shaw,standing desk,1,$475.50,20%,Silverline Consulting
+SO-10348,2025-10-15, East,Jordan Kim,34in ultrawide monitor,1,532.43,10%,Pinecrest Logistics
+SO-10349,"Sep 25, 2025",SOUTH,Taylor Brooks,  27in Monitor ,10,USD 269.06,0.20,Pinecrest Logistics
+SO-10350,04/01/2025,S.,Chris Diaz,Standing Desk,5,$488.13,,Summit Media
+SO-10351,"Jun 14, 2025",north,Jamie Lee,27in Monitor,2,292.22,0,Northwind Media
+SO-10352,2025-01-23, East,Jordan Kim,Standing Desk,1,503.79,0,Cedar Labs
+SO-10353,2025-09-03,north,Alex Morgan,USB-C Hub,5,41.09,0.05,Brightline Labs
+SO-10354,"Dec 10, 2025",East,Jordan Kim,34in Ultrawide Monitor,10,572.97,0.10,Acme Group
+SO-10355,2025/08/02,N.,Jamie Lee,Laptop Stand,1,44.02,0,Redwood Supplies
+SO-10356,"Mar 05, 2025",north,Alex Morgan,ergonomic chair,5,$324.40,0,Lakeside Design
+SO-10357,2025/12/03,N.,Alex Morgan,Ergonomic Chair,5,341.95,0.10,Cedar Supplies
+SO-10358,"Jun 01, 2025",East,Jordan Kim,27in Monitor,3,$272.56,0.20,Ironbridge Studio
+SO-10359,2025-10-17,west,Morgan Shaw,34in Ultrawide Monitor,2,525.85,20%,Lakeside Labs
+SO-10360,,N.,Jamie Lee,Laptop Stand,2,42.80,0%,Northwind Supplies
+SO-10361,2025-12-24,SOUTH,Chris Diaz,34in Ultrawide Monitor,1,547.53,0%,Summit Studio
+SO-10311,"Jul 19, 2025",WEST,Riley Chen,  USB-C Hub ,1,$39.34,0,Silverline Studio
+SO-10362,2025/04/28,NORTH,Alex Morgan,Mechanical Keyboard,3,92.65,10%,Acme Design
+SO-10363,2025/02/05,east,Casey Patel,USB-C Hub,5,40.50,0%,Acme Media
+SO-10364,04/10/2025, North ,Jamie Lee,Standing Desk,2,489.09,10%,Summit Design
+SO-10365,2025/06/22,S.,Taylor Brooks,Wireless Mouse,1,$25.07,0,Pinecrest Consulting
+SO-10366,"Oct 24, 2025",E.,Jordan Kim,27in Monitor,2,$283.96,25%,Redwood Consulting
+SO-10367,08/06/2025,E.,Jordan Kim,34in Ultrawide Monitor,1,522.85,0,Orbit Studio
+SO-10368,2025/12/19,West,Morgan Shaw,USB-C Hub,5,40.27,0%,Summit Studio
+SO-10369,"Jan 25, 2025",north,Jamie Lee,ergonomic chair,1,$314.53,0.20,Northwind Media
+SO-10283,14/08/2025,South ,Chris Diaz,Wireless Mouse,2,24.72,10%,Lakeside Media
+SO-10370,"Feb 18, 2025",East,Jordan Kim,27in monitor,3,USD 268.01,0,Acme Logistics
+SO-10371,2025/02/21,N.,Alex Morgan,Wireless Mouse,3,24.41,0.10,Orbit Consulting
+SO-10372,2025/11/26,North,Jamie Lee,27in Monitor,1,$291.67,15%,Blue Harbor Consulting
+SO-10373,2025-11-11, North ,Alex Morgan,Standing Desk,4,$488.52,0%,Pinecrest Media
+SO-10374,, North ,Alex Morgan,Wireless Mouse,1,25.54,0.05,Acme Logistics
+SO-10375,2025/01/26,E.,Jordan Kim,Ergonomic Chair,1,$339.10,10%,Northwind Logistics
+SO-10376,2025-01-20, North ,Alex Morgan,USB-C Hub,1,40.02,20%,Pinecrest Group
+SO-10377,2025/09/03,WEST,Riley Chen,Ergonomic Chair,1,$340.05,10%,Acme Supplies
+SO-10378,04/05/2025,N.,Alex Morgan,ERGONOMIC CHAIR,,324.72,0,Northwind Design
+SO-10379,2025/07/01,north,Alex Morgan,MECHANICAL KEYBOARD,3,89.83,0,Northwind Media
+SO-10380,2025-01-06,E.,Jordan Kim,  Mechanical Keyboard ,3,91.51,0%,Redwood Supplies
+SO-10381,2025/07/21, East,Jordan Kim,34IN ULTRAWIDE MONITOR,1,$527.74,0%,Summit Design
+SO-10382,20/04/2025,west,Riley Chen,Standing Desk,1,511.00,20%,Pinecrest Studio
+SO-10383,07/05/2025, East,Jordan Kim,Laptop Stand,1,43.25,0,Acme Media
+SO-10384,"Feb 20, 2025",SOUTH,Chris Diaz,Ergonomic Chair, 2.0 ,327.61,0%,Northwind Labs
+SO-10385,14/07/2025,N.,Alex Morgan,laptop stand,1,44.08,0,Silverline Consulting
+SO-10386,01/07/2025,E.,Jordan Kim,27in Monitor, 1.0 ,277.17,,Orbit Media
+SO-10387,2025-07-26, East,Jordan Kim,MECHANICAL KEYBOARD,2,86.69,5%,Acme Logistics
+SO-10388,2025/04/23,south,Taylor Brooks,Wireless Mouse,20,$24.90,,Orbit Labs
+SO-10389,02/05/2025,North,Jamie Lee,34in Ultrawide Monitor,3,555.18,5%,Cedar Media
+SO-10390,2025-02-12,S.,Chris Diaz,WIRELESS MOUSE,2,24.18,5%,Pinecrest Supplies
+SO-10391,"Oct 28, 2025",W.,Morgan Shaw,27in Monitor,4,USD 286.28,0,Redwood Studio
+SO-10392,2025-02-23,east,Casey Patel,34in ultrawide monitor,2,$541.76,10%,Blue Harbor Supplies
+SO-10393,05/02/2025,South ,Taylor Brooks,27in Monitor,2,N/A,0,Blue Harbor Studio
+SO-10394,"Nov 27, 2025",West  ,Morgan Shaw,Laptop Stand,2,44.29,0.05,Northwind Supplies
+SO-10395,12/03/2025,W.,Morgan Shaw,  Wireless Mouse ,1,24.45,20%,Northwind Consulting
+SO-10396,2025-02-11,EAST,Casey Patel,STANDING DESK,1,483.26,5%,Summit Media
+SO-10397,"Jan 16, 2025",EAST,Casey Patel,Standing Desk,10,481.84,25%,Lakeside Supplies
+SO-10398,2025-08-15,SOUTH,Chris Diaz,Mechanical Keyboard,3,92.56,,
+SO-10399,2025-09-19,E.,Casey Patel,  34in Ultrawide Monitor ,1,526.14,15%,Lakeside Supplies
+SO-10400,2025/02/28,S.,Chris Diaz,  Ergonomic Chair ,2,321.91,0,Pinecrest Studio
+SO-10401,14/11/2025,EAST,Casey Patel,Ergonomic Chair,,USD 331.87,0,Blue Harbor Consulting
+SO-10402,09/09/2025,South ,Taylor Brooks,Standing Desk, 3.0 ,511.74,0%,Pinecrest Group
+SO-10403,2025/07/01,West,Morgan Shaw,USB-C Hub,1,41.30,15%,Acme Consulting
+SO-10404,2025/04/03,East,Casey Patel,Laptop Stand,2,45.30,15%,
+SO-10405,"May 23, 2025",North,Jamie Lee,USB-C Hub,1,$38.95,5%,Lakeside Studio
+SO-10406,"Feb 25, 2025",NORTH,Jamie Lee,laptop stand,5,46.47,10%,Northwind Labs
+SO-10407,16/05/2025,S.,Chris Diaz,USB-C Hub,1,$38.14,0,Acme Logistics
+SO-10408,"May 12, 2025",north,Jamie Lee,standing desk,5,$503.87,10%,Northwind Logistics
+SO-10409,2025-04-07, North ,Jamie Lee,mechanical keyboard,2,91.34,,Pinecrest Design
+SO-10410,03/04/2025,S.,Chris Diaz,  Wireless Mouse ,4,$25.70,20%,Summit Consulting
+SO-10411,2025-05-06,W.,Riley Chen,27in Monitor,2,$266.96,15%,Acme Studio
+SO-10412,2025-02-07,west,Morgan Shaw,Standing Desk,2,503.46,0,Blue Harbor Media
+SO-10413,2025-05-15,North,Jamie Lee,USB-C Hub,2,38.95,0%,Lakeside Group
+SO-10414,2025/06/18,SOUTH,Chris Diaz,ergonomic chair,1,314.84,0.15,Pinecrest Studio
+SO-10415,04/10/2025,North,Jamie Lee,Ergonomic Chair,3,344.71,0.10,Blue Harbor Group
+SO-10416,"Jun 16, 2025", North ,Jamie Lee,34in Ultrawide Monitor,4,$565.52,0.20,Blue Harbor Supplies
+SO-10417,2025/07/08,East,Jordan Kim,USB-C Hub,1,$40.44,15%,Silverline Group
+SO-10418,2025/01/25,E.,Casey Patel,Standing Desk,4,484.13,10%,Acme Design
+SO-10419,04/12/2025,S.,Taylor Brooks,Laptop Stand,5,44.74,0%,Ironbridge Consulting
+SO-10420,2025/11/19,EAST,Casey Patel,Standing Desk,-2,516.68,0.05,Cedar Labs
+SO-10421,"Sep 05, 2025",West  ,Riley Chen,Laptop Stand,4,45.38,10%,Lakeside Design
+SO-10422,"Apr 10, 2025",East,Casey Patel,Mechanical Keyboard,5,N/A,0,Summit Logistics
+SO-10423,2025/07/01,West,Riley Chen,Ergonomic Chair,2,323.16,0%,Northwind Supplies
+SO-10424,2025-05-14,NORTH,Jamie Lee,Mechanical Keyboard,5,89.32,,Silverline Consulting
+SO-10425,"Jan 26, 2025",E.,Casey Patel,Ergonomic Chair,1,$338.73,0.10,Summit Studio
+SO-10426,2025/06/25,east,Casey Patel,Wireless Mouse,3,25.03,0,Silverline Studio
+SO-10427,2025/01/07,South ,Taylor Brooks,USB-C Hub,1,40.47,0.10,Summit Logistics
+SO-10428,09/09/2025,EAST,Casey Patel,27in Monitor,2,268.22,,Brightline Labs
+SO-10429,2025/02/09,West,Riley Chen,34in Ultrawide Monitor,3,531.21,15%,Orbit Design
+SO-10430,2025-10-03,S.,Taylor Brooks,USB-C Hub,1,39.78,0.05,Cedar Logistics
+SO-10431,26/10/2025,EAST,Casey Patel,27in Monitor,10,$271.13,0%,Ironbridge Labs
+SO-10432,"May 14, 2025",South ,Taylor Brooks,27in Monitor, 10.0 ,289.59,20%,Acme Design
+SO-10433,"Sep 02, 2025",East,Jordan Kim,27in Monitor,1,275.78,0.05,Summit Studio
+SO-10434,"Dec 25, 2025", North ,Alex Morgan,27in Monitor,5,269.52,0,Pinecrest Design
+SO-10435,"Dec 11, 2025", East,Casey Patel,Mechanical Keyboard, 4.0 ,$90.77,5%,Northwind Group
+SO-10436,05/11/2025,north,Alex Morgan,27in Monitor,3,273.80,0%,Pinecrest Labs
+SO-10437,09/10/2025, North ,Jamie Lee,Laptop Stand,4,$43.64,,Redwood Group
+SO-10438,2025/09/03,W.,Morgan Shaw,27IN MONITOR,1,$288.82,,Acme Labs
+SO-10439,"Jun 15, 2025",WEST,Morgan Shaw,Standing Desk,1,$509.66,0,Summit Design
+SO-10440,2025/03/06,south,Taylor Brooks,USB-C Hub,1,$41.38,0,Northwind Labs
+SO-10441,2025-12-13,E.,Jordan Kim,ergonomic chair,3,336.77,0%,Silverline Supplies
+SO-10442,2025/12/20,EAST,Jordan Kim,Wireless Mouse,1,25.00,0%,Northwind Supplies
+SO-10443,"Dec 15, 2025",North,Alex Morgan,Laptop Stand,3,USD 44.70,0%,Orbit Group
+SO-10444,2025/12/20,west,Morgan Shaw,34in ultrawide monitor,2,$545.47,,Pinecrest Design
+SO-10445,2025/10/14, North ,Jamie Lee,STANDING DESK,1,$491.84,0.10,Blue Harbor Consulting
+SO-10446,2025-04-27,N.,Alex Morgan,34in Ultrawide Monitor,2,N/A,,Cedar Logistics
+SO-10447,22/10/2025,North,Alex Morgan,Laptop Stand,2,47.03,15%,Summit Logistics
+SO-10448,02/01/2025,east,Jordan Kim,Standing Desk,1,510.55,10%,Blue Harbor Labs
+SO-10449,2025-09-03,south,Chris Diaz,USB-C Hub,1,40.57,0,Blue Harbor Group
+SO-10450,2025-11-24,WEST,Riley Chen,34in Ultrawide Monitor,5,554.68,0,Blue Harbor Consulting
+SO-10451,20/11/2025,north,Jamie Lee,Ergonomic Chair,1,$329.44,0.25,Orbit Group
+SO-10452,2025/11/10,NORTH,Alex Morgan,USB-C Hub,3,38.71,0,Orbit Design
+SO-10453,2025-09-19,West  ,Riley Chen,Laptop Stand,1,$43.12,0.05,Ironbridge Logistics
+SO-10454,15/08/2025,east,Jordan Kim,standing desk,3,USD 487.28,25%,Blue Harbor Supplies
+SO-10455,2025/01/13,NORTH,Jamie Lee,USB-C Hub,3,39.34,0%,Blue Harbor Consulting
+SO-10456,04/01/2025,West  ,Riley Chen,27in monitor,5,$270.89,0.05,Acme Logistics
+SO-10457,24/12/2025,EAST,Casey Patel,standing desk, 2.0 ,516.95,5%,Orbit Group
+SO-10458,2025/11/24,east,Jordan Kim,34in Ultrawide Monitor,1,USD 543.49,5%,Summit Logistics
+SO-10459,16/06/2025, North ,Jamie Lee,Laptop Stand,2,44.71,0%,Silverline Supplies
+SO-10460,"Oct 15, 2025", North ,Alex Morgan,34in Ultrawide Monitor,3,542.98,0,Northwind Studio
+SO-10461,2025-03-16,North,Jamie Lee,Ergonomic Chair,10,$328.79,,Blue Harbor Studio
+SO-10462,2025-02-08,N.,Jamie Lee,27in Monitor,2,292.77,10%,Lakeside Supplies
+SO-10463,2025-01-15,W.,Riley Chen,Mechanical Keyboard,20,$91.51,5%,Cedar Media
+SO-10361,2025-12-24,SOUTH,Chris Diaz,34in Ultrawide Monitor,1,547.53,0%,Summit Studio
+SO-10464,"Apr 15, 2025",east,Jordan Kim,Standing Desk,3,479.00,5%,Brightline Group
+SO-10465,10/07/2025,east,Casey Patel,Mechanical Keyboard,1,90.92,0,Pinecrest Logistics
+SO-10466,2025-07-22,South,Taylor Brooks,Wireless Mouse,2,$25.67,10%,Orbit Logistics
+SO-10467,"Sep 21, 2025", North ,Jamie Lee,Wireless Mouse,20,26.19,10%,Ironbridge Group
+SO-10468,2025/05/27,NORTH,Jamie Lee,USB-C Hub,3,$39.29,0%,Orbit Labs
+SO-10469,"Oct 05, 2025",east,Jordan Kim,34in ultrawide monitor,1,549.64,0,Summit Media
+SO-10470,2025-12-04, East,Casey Patel,Laptop Stand, 1.0 ,USD 45.03,0,Ironbridge Group
+SO-10471,21/08/2025, East,Jordan Kim,27IN MONITOR,2,$272.99,0.10,Pinecrest Logistics
+SO-10472,2025/10/27,South,Taylor Brooks,Mechanical Keyboard,1,92.46,0,Summit Labs
+SO-10473,15/09/2025, East,Casey Patel,STANDING DESK,3,494.85,,Ironbridge Studio
+SO-10474,2025-07-24,North,Jamie Lee,Laptop Stand, 10.0 ,$43.28,0.15,Summit Group
+SO-10475,"Apr 16, 2025",NORTH,Alex Morgan,  USB-C Hub ,1,$39.85,0%,Blue Harbor Studio
+SO-10476,19/06/2025,south,Taylor Brooks,Standing Desk,5,$513.04,0%,Blue Harbor Consulting
+SO-10477,2025/09/14,SOUTH,Chris Diaz,Ergonomic Chair,1,314.06,10%,Summit Group
+SO-10478,2025-02-18,North,Alex Morgan,Wireless Mouse,10,$25.04,10%,Silverline Logistics
+SO-10479,20/11/2025,South ,Chris Diaz,Wireless Mouse,2,USD 26.07,,Blue Harbor Design
+SO-10480,2025-04-06,N.,Jamie Lee,  Mechanical Keyboard ,1,USD 93.02,10%,Cedar Studio
+SO-10481,09/12/2025,South ,Taylor Brooks,Mechanical Keyboard,-1,USD 86.68,5%,Orbit Design
+SO-10482,21/01/2025,N.,Alex Morgan,Wireless Mouse,1,$26.15,10%,Redwood Studio
+SO-10483,2025/12/12,East,Jordan Kim,USB-C Hub,-4,39.65,0,Acme Studio
+SO-10484,"Dec 09, 2025",East,Jordan Kim,Ergonomic Chair,20,USD 340.27,0,Ironbridge Labs
+SO-10485,"Feb 18, 2025",WEST,Morgan Shaw,Ergonomic Chair,1,USD 329.16,15%,Pinecrest Logistics
+SO-10486,23/05/2025, North ,Jamie Lee,Wireless Mouse,3,N/A,,Redwood Design
+SO-10487,"Nov 22, 2025",South ,Chris Diaz,Mechanical Keyboard,2,91.78,15%,Pinecrest Consulting
+SO-10488,01/03/2025,North,Jamie Lee,Wireless Mouse,4,25.44,0.10,Acme Design
